@@ -20,6 +20,7 @@ links:
       url: "https://github.com/hidane-dev/benchmark-results"
 featured: true
 order: 1
+relatedPost: "hidane-firestore-emulator-without-java"
 ---
 
 ## Overview

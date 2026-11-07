@@ -16,6 +16,7 @@ links:
       url: "https://www.npmjs.com/package/spendctl"
 featured: true
 order: 4
+relatedPost: "spendctl-spend-policy-for-ai-agents"
 ---
 
 ## Overview

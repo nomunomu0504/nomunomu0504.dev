@@ -13,6 +13,7 @@ links:
   appStore: "https://apps.apple.com/app/id6794009964"
 featured: false
 order: 8
+relatedPost: "stacky-clipboard-history-for-iphone-and-mac"
 ---
 
 ## 概要

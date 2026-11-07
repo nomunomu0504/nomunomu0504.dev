@@ -19,6 +19,7 @@ links:
       url: "https://github.com/marketplace/actions/forecall-lint-for-mcp-tools"
 featured: true
 order: 2
+relatedPost: "forecall-scoring-mcp-tool-descriptions"
 ---
 
 ## Overview

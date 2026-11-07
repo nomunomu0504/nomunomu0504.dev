@@ -17,6 +17,7 @@ links:
       url: "https://chromewebstore.google.com/detail/laterhub/lgipnibklcpnafekgdpldihbjhodjgmk"
 featured: true
 order: 5
+relatedPost: "laterhub-read-later-for-teams"
 ---
 
 ## 概要

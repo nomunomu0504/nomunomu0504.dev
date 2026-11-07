@@ -7,11 +7,12 @@ kind: "WEB · MAP"
 status: "LIVE"
 active: true
 role: "Design, implementation, operations"
-stack: ["Next.js", "Vercel"]
+stack: ["Next.js", "Supabase", "PostGIS", "MapLibre", "Vercel"]
 links:
   website: "https://minnama.beer"
 featured: false
 order: 7
+relatedPost: "minnama-draft-beer-map"
 ---
 
 ## Overview

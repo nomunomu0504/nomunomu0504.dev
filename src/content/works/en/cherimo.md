@@ -17,6 +17,7 @@ links:
       url: "https://www.producthunt.com/products/cherimo"
 featured: true
 order: 6
+relatedPost: "cherimo-remembering-the-small-things"
 ---
 
 ## Overview
