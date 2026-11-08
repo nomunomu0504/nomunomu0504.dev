@@ -13,6 +13,8 @@ stack: ["Rust", "hidapi", "axum", "tokio", "WebSocket"]
 links:
   github: "https://github.com/nomunomu0504/sub-screen-player"
   website: "https://subscreen.dev"
+cover: "../../../assets/works/sub-screen-player/hero-en.webp"
+coverAlt: "The subscreen.dev landing page"
 featured: true
 order: 3
 ---

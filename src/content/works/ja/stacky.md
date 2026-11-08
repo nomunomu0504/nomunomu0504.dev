@@ -11,6 +11,13 @@ stack: ["React Native", "Expo", "Swift", "AppKit"]
 links:
   website: "https://stacky.tools"
   appStore: "https://apps.apple.com/app/id6794009964"
+cover: "../../../assets/works/stacky/og-ja.webp"
+coverAlt: "Stackyの OGP 画像"
+screenshots:
+  - src: "../../../assets/works/stacky/hero-ja.webp"
+    alt: "stacky.tools のトップページ"
+  - src: "../../../assets/works/stacky/screens-ja.webp"
+    alt: "履歴、背面タップ、iPhone と Mac の同期の 3 画面"
 featured: false
 order: 8
 relatedPost: "stacky-clipboard-history-for-iphone-and-mac"

@@ -11,6 +11,13 @@ stack: ["React Native", "Expo", "Swift", "AppKit"]
 links:
   website: "https://stacky.tools"
   appStore: "https://apps.apple.com/app/id6794009964"
+cover: "../../../assets/works/stacky/og-en.webp"
+coverAlt: "Stacky social preview image"
+screenshots:
+  - src: "../../../assets/works/stacky/hero-en.webp"
+    alt: "The stacky.tools landing page"
+  - src: "../../../assets/works/stacky/screens-en.webp"
+    alt: "History, Back Tap and iPhone–Mac sync"
 featured: false
 order: 8
 relatedPost: "stacky-clipboard-history-for-iphone-and-mac"

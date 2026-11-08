@@ -18,6 +18,11 @@ links:
       url: "https://github.com/hidane-dev/setup-hidane"
     - label: "benchmark-results"
       url: "https://github.com/hidane-dev/benchmark-results"
+cover: "../../../assets/works/hidane/og.webp"
+coverAlt: "hidane social preview image"
+screenshots:
+  - src: "../../../assets/works/hidane/hero-en.webp"
+    alt: "The hidane.dev landing page"
 featured: true
 order: 1
 relatedPost: "hidane-firestore-emulator-without-java"

@@ -15,6 +15,13 @@ links:
   other:
     - label: "Chrome Web Store"
       url: "https://chromewebstore.google.com/detail/laterhub/lgipnibklcpnafekgdpldihbjhodjgmk"
+cover: "../../../assets/works/laterhub/og-ja.webp"
+coverAlt: "LaterHubの OGP 画像"
+screenshots:
+  - src: "../../../assets/works/laterhub/hero-ja.webp"
+    alt: "laterhub.app のトップページ"
+  - src: "../../../assets/works/laterhub/screens-ja.webp"
+    alt: "ライブラリ、AI 要約、チームのコメントの 3 画面"
 featured: true
 order: 5
 relatedPost: "laterhub-read-later-for-teams"

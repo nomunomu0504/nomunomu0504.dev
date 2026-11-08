@@ -32,12 +32,12 @@ const hasVisual = Boolean(work.data.cover) || placeholder;
   </div>
   {
     work.data.cover ? (
-      <div class="shot">
+      <div class="shot cover">
         <Image src={work.data.cover} alt={work.data.coverAlt ?? ''} widths={[480, 960]} sizes="(min-width: 768px) 560px, 100vw" />
       </div>
     ) : (
       placeholder && (
-        <div class="ph aspect-[16/10]" aria-hidden="true">
+        <div class="ph aspect-[1200/630]" aria-hidden="true">
           [screenshot]
         </div>
       )

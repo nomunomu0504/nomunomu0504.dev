@@ -17,6 +17,11 @@ links:
       url: "https://github.com/forecall/forecall-mcp"
     - label: "GitHub Marketplace · Forecall lint"
       url: "https://github.com/marketplace/actions/forecall-lint-for-mcp-tools"
+cover: "../../../assets/works/forecall/og-en.webp"
+coverAlt: "Forecall social preview image"
+screenshots:
+  - src: "../../../assets/works/forecall/hero-en.webp"
+    alt: "The forecall.dev landing page"
 featured: true
 order: 2
 relatedPost: "forecall-scoring-mcp-tool-descriptions"

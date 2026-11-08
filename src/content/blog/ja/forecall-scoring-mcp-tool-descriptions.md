@@ -10,7 +10,7 @@ draft: false
 
 MCP サーバーをいくつか作って使ううちに、エージェントがツールを選び間違える、引数の形を間違える、という場面に何度も出会った。モデルが見ているのは `tools/list` が返す名前と description と inputSchema だけだ。つまりツール説明の書き方が、そのまま呼ばれ方になる。それなのに、説明文を lint する道具がなかった。
 
-![forecall.dev のトップページ](../../../assets/blog/forecall-scoring-mcp-tool-descriptions/site.webp "forecall.dev。filesystem サーバーの list_directory_with_sizes は 48 点、list_directory は 38 点")
+![forecall.dev のトップページ](../../../assets/blog/forecall-scoring-mcp-tool-descriptions/site-ja.webp "forecall.dev。filesystem サーバーの list_directory_with_sizes は 48 点、list_directory は 38 点")
 
 ## 公開サーバーを採点してみた
 

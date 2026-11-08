@@ -10,6 +10,13 @@ role: "Design, implementation, operations"
 stack: ["Next.js", "Supabase", "PostGIS", "MapLibre", "Vercel"]
 links:
   website: "https://minnama.beer"
+cover: "../../../assets/works/minnama/og-en.webp"
+coverAlt: "minnama.beer social preview image"
+screenshots:
+  - src: "../../../assets/works/minnama/hero-en.webp"
+    alt: "The minnama.beer landing page"
+  - src: "../../../assets/works/minnama/screens-en.webp"
+    alt: "Map, area page and place page"
 featured: false
 order: 7
 relatedPost: "minnama-draft-beer-map"

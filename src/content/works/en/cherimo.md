@@ -15,6 +15,13 @@ links:
   other:
     - label: "Product Hunt"
       url: "https://www.producthunt.com/products/cherimo"
+cover: "../../../assets/works/cherimo/og-en.webp"
+coverAlt: "Cherimo social preview image"
+screenshots:
+  - src: "../../../assets/works/cherimo/hero-en.webp"
+    alt: "The cherimo.app landing page"
+  - src: "../../../assets/works/cherimo/screens-en.webp"
+    alt: "Home, anniversaries and the AI assistant"
 featured: true
 order: 6
 relatedPost: "cherimo-remembering-the-small-things"

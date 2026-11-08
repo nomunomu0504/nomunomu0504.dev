@@ -15,6 +15,13 @@ links:
   other:
     - label: "Chrome Web Store"
       url: "https://chromewebstore.google.com/detail/laterhub/lgipnibklcpnafekgdpldihbjhodjgmk"
+cover: "../../../assets/works/laterhub/og-en.webp"
+coverAlt: "LaterHub social preview image"
+screenshots:
+  - src: "../../../assets/works/laterhub/hero-en.webp"
+    alt: "The laterhub.app landing page"
+  - src: "../../../assets/works/laterhub/screens-en.webp"
+    alt: "Library, AI summary and team comments"
 featured: true
 order: 5
 relatedPost: "laterhub-read-later-for-teams"

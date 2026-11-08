@@ -14,6 +14,11 @@ links:
   other:
     - label: "npm · spendctl"
       url: "https://www.npmjs.com/package/spendctl"
+cover: "../../../assets/works/spendctl/og.webp"
+coverAlt: "spendctlの OGP 画像"
+screenshots:
+  - src: "../../../assets/works/spendctl/hero-ja.webp"
+    alt: "spendctl.dev のトップページ"
 featured: true
 order: 4
 relatedPost: "spendctl-spend-policy-for-ai-agents"

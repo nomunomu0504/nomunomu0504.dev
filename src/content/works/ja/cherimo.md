@@ -15,6 +15,13 @@ links:
   other:
     - label: "Product Hunt"
       url: "https://www.producthunt.com/products/cherimo"
+cover: "../../../assets/works/cherimo/og-ja.webp"
+coverAlt: "Cherimoの OGP 画像"
+screenshots:
+  - src: "../../../assets/works/cherimo/hero-ja.webp"
+    alt: "cherimo.app のトップページ"
+  - src: "../../../assets/works/cherimo/screens-ja.webp"
+    alt: "ホーム、記念日、AI アシスタントの 3 画面"
 featured: true
 order: 6
 relatedPost: "cherimo-remembering-the-small-things"

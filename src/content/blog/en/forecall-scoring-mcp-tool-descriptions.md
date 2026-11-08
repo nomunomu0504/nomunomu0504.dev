@@ -10,7 +10,7 @@ draft: false
 
 Building and using a few MCP servers, I kept watching agents pick the wrong tool or get the argument shape wrong. The model sees only what `tools/list` returns: a name, a description and an input schema. How a tool is described is how it gets called. And yet there was no linter for descriptions.
 
-![The forecall.dev landing page](../../../assets/blog/forecall-scoring-mcp-tool-descriptions/site.webp "forecall.dev: list_directory_with_sizes scores 48, list_directory 38")
+![The forecall.dev landing page](../../../assets/blog/forecall-scoring-mcp-tool-descriptions/site-en.webp "forecall.dev: list_directory_with_sizes scores 48, list_directory 38")
 
 ## Scoring public servers
 
