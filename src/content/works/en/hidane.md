@@ -4,7 +4,7 @@ description: "A Firestore emulator without Java: a single Rust binary that works
 date: 2026-10-09
 type: "oss"
 kind: "RUST"
-status: "v0.6.0"
+status: "v0.7.0"
 active: true
 period: "2026.10 — present"
 license: "MIT OR Apache-2.0"
@@ -24,7 +24,7 @@ screenshots:
   - src: "../../../assets/works/hidane/hero-en.webp"
     alt: "The hidane.dev landing page"
 featured: true
-order: 1
+order: 4
 relatedPost: "hidane-firestore-emulator-without-java"
 ---
 
@@ -41,4 +41,5 @@ The official Cloud Firestore emulator needs a JDK and is slow to start. hidane (
 ## Technical notes
 
 - A tonic / tokio gRPC server with axum for REST, checked against the official emulator for documents, queries, aggregations, vector search, transactions, listeners, exports and imports
+- Started with `--database-mode datastore-mode`, it serves Datastore mode and answers the Cloud Datastore client libraries; on an enterprise database it runs pipelines and stores the BSON types, and it reports the indexes your queries need
 - Also stands in for the Cloud SDK image in Testcontainers

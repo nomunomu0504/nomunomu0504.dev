@@ -23,7 +23,7 @@ screenshots:
   - src: "../../../assets/works/forecall/hero-ja.webp"
     alt: "forecall.dev のトップページ"
 featured: true
-order: 2
+order: 5
 relatedPost: "forecall-scoring-mcp-tool-descriptions"
 ---
 

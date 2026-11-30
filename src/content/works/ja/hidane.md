@@ -4,7 +4,7 @@ description: "Java 不要の Firestore エミュレータ。Rust の単一バイ
 date: 2026-10-09
 type: "oss"
 kind: "RUST"
-status: "v0.6.0"
+status: "v0.7.0"
 active: true
 period: "2026.10 — present"
 license: "MIT OR Apache-2.0"
@@ -24,7 +24,7 @@ screenshots:
   - src: "../../../assets/works/hidane/hero-ja.webp"
     alt: "hidane.dev のトップページ"
 featured: true
-order: 1
+order: 4
 relatedPost: "hidane-firestore-emulator-without-java"
 ---
 
@@ -41,4 +41,5 @@ relatedPost: "hidane-firestore-emulator-without-java"
 ## 技術的なポイント
 
 - tonic / tokio の gRPC サーバーに axum の REST を同居させ、ドキュメント・クエリ・集計・ベクトル検索・トランザクション・リスナー・エクスポートとインポートまでを公式と突き合わせている
+- `--database-mode datastore-mode` で起動すると Datastore モードとして動き、Cloud Datastore のクライアントライブラリにも応える。Enterprise エディションではパイプラインと BSON 型にも対応し、クエリに必要なインデックスも報告する
 - Testcontainers では Cloud SDK イメージの代替としても使える

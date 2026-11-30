@@ -23,7 +23,7 @@ screenshots:
   - src: "../../../assets/works/forecall/hero-en.webp"
     alt: "The forecall.dev landing page"
 featured: true
-order: 2
+order: 5
 relatedPost: "forecall-scoring-mcp-tool-descriptions"
 ---
 
